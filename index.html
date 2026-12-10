@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pluck vs Arcads vs Creatify — honest $5 vs $110/mo test for Shopify & TikTok Shop sellers</title>
+<meta name="description" content="Hands-on test of Pluck for Shopify/TikTok Shop sellers: three real hook scores from the Google JEV scorer, a live 9:16 AI host answering a shipping objection, real pricing ($0/$5/$19/$29), and where Arcads and Creatify still win.">
+<link rel="canonical" href="https://ciperx.github.io/pluck-seller-guide/">
+<meta property="og:title" content="Pluck vs Arcads vs Creatify — tested for $5, not $110/mo">
+<meta property="og:description" content="Real hook scores (2.06 / 2.26 / 2.04 / 2.39), a live host answer in 833 ms, real pricing — plus where the monthly tools still win.">
+<meta property="og:type" content="article"><meta property="og:image" content="https://ciperx.github.io/pluck-seller-guide/scorer-result.png">
+<style>
+:root{--ink:#101418;--dim:#5b6672;--line:#e3e8ee;--accent:#0a7c5a}
+*{box-sizing:border-box}
+body{margin:0;background:#fbfcfd;color:var(--ink);font:17px/1.68 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:48px 22px 96px}
+h1{font-size:38px;line-height:1.16;letter-spacing:-.022em;margin:0 0 18px;font-weight:800}
+h2{font-size:24px;letter-spacing:-.015em;margin:44px 0 12px;font-weight:750;border-top:1px solid var(--line);padding-top:26px}
+h3{font-size:18px;margin:26px 0 8px}
+p{margin:0 0 16px} em{color:var(--dim)}
+a{color:var(--accent);text-decoration-thickness:1.5px;text-underline-offset:2px}
+ul{margin:0 0 18px;padding-left:22px} li{margin:6px 0}
+code{background:#eef2f6;padding:1px 5px;border-radius:4px;font-size:.9em}
+hr{border:0;border-top:1px solid var(--line);margin:34px 0}
+p.num{margin:0 0 10px;padding-left:2px}
+img{max-width:100%;border:1px solid var(--line);border-radius:10px;margin:10px 0 20px}
+.meta{color:var(--dim);font-size:14px;margin-bottom:30px}
+figure{margin:22px 0}
+figcaption{color:var(--dim);font-size:13.5px}
+</style></head><body><main>
+<div class="meta">Hands-on merchant test · 10 December 2026 · no affiliate links</div>
+<h1>Pluck vs Arcads vs Creatify: what a Shopify/TikTok Shop seller actually gets for $5 once instead of $110/month</h1>
+<p><em>Tested first-hand on 10 December 2026. All scores, timings and quotes below are from real requests I made to plucklive.com today.</em></p>
+<p>If you sell on Shopify or TikTok Shop, you have probably been pitched &quot;AI UGC&quot; for $39–$110/month. The pitch is always the same: generate 20 talking-head videos a week, test 40 hooks, scale winners. The bill is also always the same, and it arrives every month whether or not you shipped anything.</p>
+<p>Pluck takes the opposite bet: charge <strong>$5 once</strong>, no subscription, and put the AI host <strong>live on the product page</strong> instead of inside a video file. That&#x27;s a different product category than Arcads/Creatify — closer to a shop assistant than to an ad factory — so it deserves an honest split: where it wins, and where it clearly does not.</p>
+<h2>The 3-second hook problem, measured</h2>
+<p>Before you record anything, the question is whether the opening line stops the scroll. Pluck exposes that as a free tool: the <a href="https://plucklive.com/tools/tiktok-hook-scorer">TikTok hook scorer</a>, which scores an opening line in ~250ms and reports the engine version. I ran three real ecommerce hooks through the public API and then re-ran one through the UI:</p>
+<ul>
+<li>&quot;POV: you&#x27;ve been storing your produce wrong your whole life&quot; → <strong>2.06</strong> (&quot;strong&quot;)</li>
+<li>&quot;Stop buying $12 matcha. This is the same grade for $4.&quot; → <strong>2.26</strong> (&quot;strong&quot;)</li>
+<li>&quot;I tested 6 protein powders for 30 days so you don&#x27;t have to&quot; → <strong>2.04</strong> (&quot;strong&quot;)</li>
+<li>UI re-run of &quot;Stop buying bitter brown matcha. This is electric emerald foam.&quot; → <strong>VIRAL (2.39/3)</strong>, engine <code>gemini-decision-1</code>, <strong>346 ms</strong></li>
+</ul>
+<p>That is the useful part: a number, an engine name and a latency, not a vibe. It also shows the limitation — all four hooks land in a narrow 2.04–2.39 band, so the scorer is better at catching <em>weak</em> hooks (talking about features, no tension) than at separating four decent ones. Treat it as a red-flag detector, not a leaderboard.</p>
+<figure><img src="scorer-result.png" alt="Pluck TikTok hook scorer returning VIRAL 2.39/3 with engine gemini-decision-1 in 346 ms"><figcaption>My own run of the free hook scorer: <strong>VIRAL (2.39/3)</strong>, engine <code>gemini-decision-1</code>, 346 ms.</figcaption></figure>
+<h2>The live host, actually exercised</h2>
+<p>On the <a href="https://plucklive.com/demo">demo storefront</a> and the <a href="https://plucklive.com/feed">feed</a>, each drop has a grounded spec sheet — origin, net weight, taste profile, caffeine, preparation, shipping — and a 9:16 host that answers against <em>that</em> sheet only.</p>
+<p>I asked a real buyer objection, the kind that kills a conversion: <strong>&quot;How long does shipping take to Jakarta, and is it free?&quot;</strong></p>
+<p>The host replied: <em>&quot;We ship within 24 hours from our US and EU hubs, and free shipping applies on orders over $50.&quot;</em> Logged timing: <strong>743 ms LLM, 833 ms total</strong>. The answer was grounded in the spec sheet, and it did not invent Indonesian shipping — it gave the real policy and let the shopper draw the conclusion. That is exactly the behaviour you want from a checkout-side assistant: annoyingly honest, never creative.</p>
+<p>Where this is genuinely better than a pre-rendered UGC video: the objection is different for every shopper (&quot;does it taste bitter?&quot;, &quot;how many cups per tin?&quot;, &quot;caffeine vs espresso?&quot;), and a video cannot answer the one they have. The <a href="https://plucklive.com/studio">Studio</a> builds one from a product URL — it reads Shopify JSON, Schema.org JSON-LD or OpenGraph, so there is no creative brief and no shoot.</p>
+<figure><img src="feed-answer.png" alt="Pluck live 9:16 host answering a shipping objection, logged at 743 ms LLM and 833 ms total"><figcaption>The live host answering my shipping objection — 743 ms LLM, 833 ms total, grounded to the spec sheet.</figcaption></figure>
+<h2>Pricing, as it actually reads</h2>
+<p>From <a href="https://plucklive.com/pricing">the pricing page</a> today (my account showed <code>Active plan: FREE</code>):</p>
+<ul>
+<li><strong>Free — $0</strong>: 2 live AI hosts, 25 grounded voice answers/month, 9:16 export with a Pluck tag, shareable bio link and store widget.</li>
+<li><strong>Single Drop Pro — $5 one-time</strong>: watermark-free 9:16 TikTok Shop MP4 exports, white-label embed, and an instant API key across all 21 API/MCP endpoints on checkout completion.</li>
+<li><strong>Creator Pack — $19</strong>: multi-drop pack for sellers with several SKUs.</li>
+<li><strong>Starter — $29/month</strong>: the only subscription, for teams that want ongoing volume.</li>
+</ul>
+<p>Put next to Arcads (~$110/mo) and Creatify (~$39–$99/mo), the comparison is really: <strong>$5 once vs $110/month, but you are buying a host, not a hook factory.</strong></p>
+<figure><img src="pricing.png" alt="Pluck pricing page: $0 Free, $5 Single Drop Pro one-time, $19 Creator Pack, $29/mo Starter"><figcaption>Pricing as shown to my account today: $0 / $5 once / $19 / $29 per month, active plan FREE.</figcaption></figure>
+<h2>Where Arcads and Creatify still win</h2>
+<p>Honestly:</p>
+<p class="num">1. <strong>Multi-avatar ad variations.</strong> If your growth model is &quot;20 UGC creators, 5 hooks each, run as paid ads&quot;, Arcads is built for that. Pluck gives you one consistent host per product, not a casting pool.</p>
+<p class="num">2. <strong>Ad-ready video files at volume.</strong> Creatify&#x27;s batch rendering, voice libraries and script-to-video pipeline are deeper. Pluck&#x27;s export is a 9:16 host clip, not a 30-second performance with b-roll.</p>
+<p class="num">3. <strong>Paid-media testing infrastructure.</strong> Hook → creative → spend → kill/scale loops live in Arcads/Creatify dashboards. Pluck&#x27;s analytics are on-site behaviour, not ad-manager ROAS.</p>
+<p class="num">4. <strong>Brand-safe editing control.</strong> With a pre-rendered file you approve every frame. A live host is grounded to a spec sheet, but it still speaks in real time.</p>
+<h2>Where Pluck wins</h2>
+<p class="num">1. <strong>Cost floor.</strong> $5 once, versus $1,320/year at Arcads&#x27; entry price. For a seller testing a single SKU, that is not close.</p>
+<p class="num">2. <strong>Coverage after the click.</strong> A video stops playing when the ad ends. The host sits on the product page 24/7 and answers the objection that actually blocks the sale.</p>
+<p class="num">3. <strong>Setup time.</strong> Paste a product URL; no brief, no creator, no render wait. My whole test — scorer, spec sheet, live question — took under ten minutes end to end.</p>
+<p class="num">4. <strong>Grounding by construction.</strong> Answers are locked to the spec sheet, which is exactly the guardrail a seller needs to avoid a hallucinated shipping promise.</p>
+<h2>What I&#x27;d tell a seller</h2>
+<p>If your bottleneck is <strong>&quot;I need 20 ad creatives this week&quot;</strong>, pay Arcads or Creatify — Pluck will frustrate you.</p>
+<p>If your bottleneck is <strong>&quot;people land on the product page and leave without asking the one question that would have closed them&quot;</strong>, the $5 Single Drop Pro is the cheapest test in this category I have seen, and the free tier is enough to verify it on one SKU before you pay.</p>
+<p>Either way: score your hook first at the <a href="https://plucklive.com/tools/tiktok-hook-scorer">hook scorer</a>, build the host in <a href="https://plucklive.com/studio">Studio</a>, and read <a href="https://plucklive.com/pricing">pricing</a> before you assume it is another subscription.</p>
+<hr>
+<p><strong>Method note.</strong> Every figure above came from my own requests on 10 Dec 2026: three <code>POST /api/tools/score-hook</code> calls (2.06 / 2.26 / 2.04, engine <code>gemini-decision-1</code>), one UI scoring at 346 ms (<code>VIRAL 2.39/3</code>), and one live host question logged at 743 ms LLM / 833 ms total. Screenshots are from those sessions. No affiliate links, no sponsored placement.</p>
+</main></body></html>
